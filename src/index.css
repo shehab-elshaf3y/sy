@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+  --color-brand-navy: #153587;
+  --color-brand-indigo: #2e3192;
+  --color-brand-sky: #0095eb;
+  --color-brand-blue: #007cc3;
+  --color-brand-sand: #b89788;
+  --color-brand-canvas: #f2f3f5;
+  --color-brand-ink: #161922;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #161922;
+    background-color: #f2f3f5;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media print {
+  @page {
+    size: landscape;
+    margin: 0;
+  }
+
+  body {
+    background: #ffffff !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-deck {
+    display: block !important;
+  }
+
+  .print-slide-page {
+    width: 100vw;
+    height: 100vh;
+    page-break-after: always;
+    break-after: page;
+    overflow: hidden;
+  }
+
+  .print-slide-page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+}

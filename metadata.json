@@ -1,0 +1,8 @@
+{
+  "name": "Remix مسار CRM — إدارة طلبات واستفسارات وشكاوى العملاء",
+  "description": "نظام متكامل لإدارة علاقات العملاء لتسجيل ومتابعة طلبات العملاء واستفساراتهم وشكواهم مع سجل متابعة وتقارير فورية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
